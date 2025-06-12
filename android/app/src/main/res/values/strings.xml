@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">wagewise</string>
+    <string name="title_activity_main">wagewise</string>
+    <string name="package_name">com.parthiban.wagewise</string>
+    <string name="custom_url_scheme">com.parthiban.wagewise</string>
+</resources>
